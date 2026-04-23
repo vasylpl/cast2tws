@@ -205,3 +205,50 @@ section p {
     color: #5a3e20;
     margin-bottom: 6px;
 }
+
+/* Jednoduché kartičky pro sekci Služby */
+.services-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.service-card {
+    text-align: left;
+    overflow: hidden;
+    padding: 0;
+}
+
+.service-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card h3,
+.service-card p {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.service-card h3 {
+    margin-top: 14px;
+}
+
+.service-card p:last-child {
+    margin-bottom: 16px;
+}
+
+.cena-hodina {
+    font-weight: bold;
+    color: #4a2c0a;
+}
+
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
