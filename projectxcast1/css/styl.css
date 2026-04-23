@@ -183,6 +183,7 @@ section p {
     display: flex;
     gap: 16px;
     margin-top: 20px;
+    flex-wrap: wrap;
 }
 
 .karta {
@@ -204,4 +205,27 @@ section p {
     font-size: 0.95rem;
     color: #5a3e20;
     margin-bottom: 6px;
+}
+
+/* Jednoduché karty v sekci Služby */
+.sluzby-karty .karta {
+    text-align: left;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sluzba-obrazek {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #c8a96e;
+    margin-bottom: 12px;
+}
+
+.cena {
+    margin-top: auto;
+    font-weight: bold;
+    color: #7a4f1e;
 }
